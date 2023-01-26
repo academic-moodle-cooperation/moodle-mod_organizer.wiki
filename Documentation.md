@@ -32,8 +32,10 @@ Above the list of participants and their bookings you see following information:
 * How many participants have reached the minumum, how many participants have reached the maximum of bookings
 
 If you press the button for the sending of the reminder emails now, an email will be sent to every participant, who has not reached the minimum of booked slots.
+
 In the list you find an entry of every booking. If a participant has no bookings yet the list show only one row for this participant (without booking data).
-The new column "Sum of bookings" shows the amount of bookings a participant has reached with a "#" before. I.e: "#3" ... this means, this participant has 3 bookings. _Notice: If you insert "#3" in the search field you can filter all participants who have 3 bookings._
+
+The new column "Sum of bookings" shows the amount of bookings a participant has reached with a "#" before. I.e: "#3" This means, this participant has 3 bookings. _Notice: If you insert "#3" in the search field you can filter all participants who have 3 bookings._
 
 ## Waiting queues (v3.11.5)
 
