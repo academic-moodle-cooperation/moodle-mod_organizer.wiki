@@ -5,7 +5,7 @@ The goal of this documentation is to describe the various functions of the Moodl
 
 The **current version** of the organizer is **4.1.1**, which has been adapted to the Moodle Version 4 standards.
 
-The next version of the organizer for Moodle Version 3.11 (**Organizer 3.11.5**) will be released by end of february 2023 and will include the possibility to **book more than one slot** in an organizer instance.
+The next version of the organizer for Moodle Version 3.11 (**Organizer 3.11.5**) will be released by end of february 2023 and will include the possibility to **book more than one slot** per participant in an organizer instance.
 
 A **completely new developed version** of the organizer is in construction and presumably will be released in summer or autumn 2023. It won't be compatible with the current versions of the organizer.
 
