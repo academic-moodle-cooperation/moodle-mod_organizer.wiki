@@ -38,3 +38,9 @@ The new column "Sum of bookings" shows the amount of bookings a participant has 
 ## Waiting queues (v3.11.5)
 
 Now as participant you can make as many waitinglist entries as you like. If a place gets free, your waiting list entry will promoted to a booking and the program checks, if you have slots to book left. If not, all your waiting list entries will be dismissed.
+
+## Slot overview options
+
+They are divided in two groups now:
+1. The first group ("Show more") places its overview options above the search/filter input field. These options **extend** the selection of rows displayed in the slot list.
+2. The second group ("Search / Filter") places these slots overview options right of the search input field, which **narrow down** the selection of displayed rows in the slot list (= filter the list).
