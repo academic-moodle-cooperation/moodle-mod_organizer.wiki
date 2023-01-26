@@ -37,7 +37,7 @@ In the list you find an entry of every booking. If a participant has no bookings
 
 The new column "Sum of bookings" shows the amount of bookings a participant has reached with a "#" before. I.e: "#3" This means, this participant has 3 bookings. _Notice: If you insert "#3" in the search field you can filter all participants who have 3 bookings._
 
-## Waiting queues (v3.11.5)
+## Waiting lists (v3.11.5)
 
 Now as participant you can make as many waitinglist entries as you like. If a place gets free, your waiting list entry will promoted to a booking and the program checks, if you have slots to book left. If not, all your waiting list entries will be dismissed.
 
