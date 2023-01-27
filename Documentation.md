@@ -25,24 +25,24 @@ New: If you choose the day and time of the "from-date" the program sets the date
 
 ## Registration view (v3.11.5)
 
-Above the list of participants and their bookings you see following information:
+Above the list of participants and their bookings you find following information:
 * How many participants there are in this instance
 * What is the minimum amount of slots to be booked by a participant
 * What is the maximum amount of slots a participant is allowed to book
 * How many participants have reached the minumum, how many participants have reached the maximum of bookings
 
-If you press the button for the sending of the reminder emails now, an email will be sent to every participant, who has not reached the minimum of booked slots.
+If you press the button for the sending of the reminder emails now, an email will be sent to every participant who has not reached the minimum of booked slots yet.
 
-In the list you find an entry of every booking. If a participant has no bookings yet the list show only one row for this participant (without booking data).
+In the list you find an entry of every booking now. If a participant has no slots booked yet the list show only one row for this participant (without booking data).
 
-The new column "Sum of bookings" shows the amount of bookings a participant has reached with a "#" before. I.e: "#3" This means, this participant has 3 bookings. _Notice: If you insert "#3" in the search field you can filter all participants who have 3 bookings._
+The new column "Sum of bookings" shows the amount of bookings a participant has done preceded by a "#". For example: "#3" means, this participant has 3 slots booked in this organizer instance. _Notice: If you insert "#3" in the search field you can filter all participants who have 3 bookings etc._
 
 ## Waiting lists (v3.11.5)
 
-Now as participant you can make as many waitinglist entries as you like. If a place gets free, your waiting list entry will promoted to a booking and the program checks, if you have slots to book left. If not, all your waiting list entries will be dismissed.
+Now as participant you can make as many waiting list entries as you like. If a place in of these slots is released, your waiting list entry will promoted to a booking and the program checks, if you have reached the maximum amount of bookings a participant is entitled to make. If so, all your waiting list entries will be dismissed.
 
 ## Slot overview options (v3.11.5)
 
 They are divided in two groups now:
 1. The first group ("Show more") places its overview options above the search/filter input field. These options **extend** the selection of rows displayed in the slot list.
-2. The second group ("Search / Filter") places these slots overview options right of the search input field, which **narrow down** the selection of displayed rows in the slot list (= filter the list).
+2. The second group ("Search / Filter") places its slots overview options on the right of the search input field. They **narrow down** the amount of displayed rows in the slots overview list (= filter the list).
