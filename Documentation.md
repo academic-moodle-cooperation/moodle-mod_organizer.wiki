@@ -50,3 +50,7 @@ They are divided in two groups now:
 ## Grading with Multiple bookings per participant (v3.11.5)
 
 If you activate grading for an organizer instance you have to choose the way moodle sums up all the grades of a single user. Under "Grade" - "Aggreggation method" in the organizer settings you can choose between "Mean of grades" (=default), "Natural" (simple addition of user's grades), "Highest Grade" or "Lowest Grade".
+
+## Deleting an appointment (v3.11.5)
+
+If an appointment was assigned by a teacher it can be deleted by a teacher as well, involved students get notified. Use action link "Delete appointment" in the registration view.
