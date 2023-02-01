@@ -46,3 +46,7 @@ Now as participant you can make as many waiting list entries as you like. If a p
 They are divided in two groups now:
 1. The first group ("Show more") places its overview options above the search/filter input field. These options **extend** the selection of rows displayed in the slot list.
 2. The second group ("Search / Filter") places its slots overview options on the right of the search input field. They **narrow down** the amount of displayed rows in the slots overview list (= filter the list).
+
+## Grading with Multiple bookings per participant (3.11.5)
+
+If you activate grading for an organizer instance you have to choose the way moodle sums up all the grades of a single user. Under "Grade" - "Aggreggation method" in the organizer settings you can choose between "Mean of grades" (=default), "Natural" (simple addition of user's grades), "Highest Grade" or "Lowest Grade".
