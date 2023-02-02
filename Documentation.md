@@ -35,7 +35,7 @@ If you press the button for the sending of the reminder emails now, an email wil
 
 In the list you find an entry of every booking now. If a participant has no slots booked yet the list show only one row for this participant (without booking data). So you are still able to find and grade a single user or to send him/her a reminder email or to assign him/her a slot.
 
-The new column "Sum of bookings" shows the amount of bookings a participant has done preceded by a "#". For example: "#3" means, this participant has 3 slots booked in this organizer instance. _Notice: If you insert "#3" in the search field you can filter all participants who have 3 bookings etc._
+The new column "Sum of bookings" shows the amount of bookings a participant has done preceded by a "#". For example: "#3" means, this participant has 3 slots booked in this organizer instance. _Notice: If you insert "#3" in the search field you can filter all participants who have booked 3 slots._
 
 ## Waiting lists (v3.11.5)
 
@@ -47,7 +47,7 @@ They are divided in two groups now:
 1. The first group ("Show more") places its overview options above the search/filter input field. These options **extend** the selection of rows displayed in the slot list.
 2. The second group ("Search / Filter") places its slots overview options on the right of the search input field. They **narrow down** the amount of displayed rows in the slots overview list (= filter the list).
 
-## Grading with Multiple bookings per participant (v3.11.5)
+## Grading with multiple bookings per participant (v3.11.5)
 
 If you activate grading for an organizer instance you have to choose the way moodle sums up all the grades of a single user. Under "Grade" - "Aggreggation method" in the organizer settings you can choose between "Mean of grades" (=default), "Natural" (simple addition of user's grades), "Highest Grade" or "Lowest Grade".
 
