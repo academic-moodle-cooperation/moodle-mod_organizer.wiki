@@ -1,5 +1,5 @@
 # What for?
-The goal of this documentation is to describe the various functions of the Moodle activity organizer in detail.
+The goal of this documentation is to describe current changes and new functions of the Moodle activity Organizer in detail.
 
 # Status quo and Roadmap
 
