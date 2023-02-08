@@ -54,3 +54,7 @@ If you activate grading for an organizer instance you have to choose the way moo
 ## Deleting an appointment (v3.11.5)
 
 If an appointment was assigned by a teacher it can be deleted by a teacher as well, involved students get notified. Use action link "Delete appointment" in the registration view.
+
+## Old and new in-app notifications in Moodle style (v3.11.5)
+
+Nearly any action an organizer user can take from now on results in a good visible feedback notification designed in typical Moodle notification styles and placed at the usual page region.
