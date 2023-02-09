@@ -23,7 +23,7 @@ In the organizer settings you will find two new input fields:
 * Minimum of slots (a participant has to book)
 * Maximum of slots (a participant is able to book)
 
-![Picture of the new settings fields](http://www.tom4you.com/images/organizer_settings_minmax.png)
+![Two new settings fields](http://www.tom4you.com/images/organizer_settings_minmax.png)
 
 _Notice: The default values (1 and 1 respective) make this organizer instance work like the organizer used to do before the introduction of the multiple bookings feature in version 3.11.5._
 
@@ -32,6 +32,8 @@ These values can not be changed anymore after the instance was created.
 ### Student's view
 
 Participant's now see a graphic in the "My slots" section which shows their multiple booking status. How many of the required bookings has been made? Has the maximum of allowed bookings been reached?
+
+![Student view with multiple bookings status](http://www.tom4you.com/images/organizer_studentview.png)
 
 ### Registration view
 
@@ -60,6 +62,8 @@ Now as participant you can make as many waiting list entries as you like. If a p
 They are divided in two groups now:
 1. The first group ("Show more") places its overview options above the search/filter input field. These options **extend** the selection of rows displayed in the slot list.
 2. The second group ("Search / Filter") places its slots overview options on the right of the search input field. They **narrow down** the amount of displayed rows in the slots overview list (= filter the list).
+
+![Slot overview functions](http://www.tom4you.com/images/organizer_slotoverviewoptions.png)
 
 ## Adding slots
 
