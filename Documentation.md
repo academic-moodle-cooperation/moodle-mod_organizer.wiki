@@ -23,6 +23,8 @@ In the organizer settings you will find two new input fields:
 * Minimum of slots (a participant has to book)
 * Maximum of slots (a participant is able to book)
 
+![Picture of the new settings fields](http://www.tom4you.com/images/organizer_settings_minmax.png)
+
 _Notice: The default values (1 and 1 respective) make this organizer instance work like the organizer used to do before the introduction of the multiple bookings feature in version 3.11.5._
 
 These values can not be changed anymore after the instance was created.
