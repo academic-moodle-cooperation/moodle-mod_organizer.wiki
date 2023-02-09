@@ -23,7 +23,7 @@ In the organizer settings you will find two new input fields:
 * Minimum of slots (a participant has to book)
 * Maximum of slots (a participant is able to book)
 
-![Two new settings fields](http://www.tom4you.com/images/organizer_settings_minmax.png)
+![Two new settings fields](http://www.tom4you.com/images/organizer_settings_minmax2.png)
 
 _Notice: The default values (1 and 1 respective) make this organizer instance work like the organizer used to do before the introduction of the multiple bookings feature in version 3.11.5._
 
@@ -33,7 +33,7 @@ These values can not be changed anymore after the instance was created.
 
 Participant's now see a graphic in the "My slots" section which shows their multiple booking status. How many of the required bookings has been made? Has the maximum of allowed bookings been reached?
 
-![Student view with multiple bookings status](http://www.tom4you.com/images/organizer_studentview.png)
+![Student view with multiple bookings status](http://www.tom4you.com/images/organizer_studentview2.png)
 
 ### Registration view
 
@@ -43,11 +43,15 @@ Above the list of participants and their bookings you find following information
 * What is the maximum amount of slots a participant is allowed to book
 * How many participants have reached the minumum, how many participants have reached the maximum of bookings
 
+![Summary registration status of this instance](http://www.tom4you.com/images/organizer_registrationview_summary2.png)
+
 If you press the button for the sending of the reminder emails now, an email will be sent to every participant who has not reached the minimum of booked slots yet.
 
 In the list you find an entry of every booking now. If a participant has no slots booked yet the list show only one row for this participant (without booking data). So you are still able to find and grade a single user or to send him/her a reminder email or to assign him/her a slot.
 
 The new column "Sum of bookings" shows the amount of bookings a participant has done preceded by a "#". For example: "#3" means, this participant has 3 slots booked in this organizer instance. _Notice: If you insert "#3" in the search field you can filter all participants who have booked 3 slots._
+
+![Column Total Bookings in registration view](http://www.tom4you.com/images/organizer_totalbookings2.jpg)
 
 ### Grading
 
@@ -73,6 +77,10 @@ New: If you choose the day and time of the "from-date" the program sets the date
 
 If an appointment was assigned by a teacher it can be deleted by a teacher as well, involved students get notified. Use action link "Delete appointment" in the registration view.
 
+![Delete appointments in registration view](http://www.tom4you.com/images/organizer_deleteappointment2.jpg)
+
 ## Old and new in-app notifications in Moodle style
 
 Nearly any action an organizer user can take will now result in a good visible feedback notification designed with typical Moodle notification styles and placed at the common page region.
+
+![User action's feedback in notification styles](http://www.tom4you.com/images/organizer_notifications.png)
