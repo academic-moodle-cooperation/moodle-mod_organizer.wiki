@@ -69,4 +69,4 @@ If an appointment was assigned by a teacher it can be deleted by a teacher as we
 
 ## Old and new in-app notifications in Moodle style
 
-Nearly any action an organizer user can take from now on results in a good visible feedback notification designed in typical Moodle notification styles and placed at the usual page region.
+Nearly any action an organizer user can take will now result in a good visible feedback notification designed with typical Moodle notification styles and placed at the common page region.
