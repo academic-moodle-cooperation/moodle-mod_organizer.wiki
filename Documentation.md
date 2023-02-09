@@ -51,7 +51,7 @@ The new column "Sum of bookings" shows the amount of bookings a participant has 
 
 ### Grading
 
-If you activate grading for an organizer instance you have to choose the way moodle sums up all the grades of a single user. Under "Grade" - "Aggreggation method" in the organizer settings you can choose between "Mean of grades" (=default), "Natural" (simple addition of user's grades), "Highest Grade" or "Lowest Grade".
+If you activate grading for an organizer instance you have to choose the way moodle sums up all the grades of a single user. Under "Grade" - "Aggregation method" in the organizer settings you can choose between "Mean of grades" (=default), "Natural" (simple addition of user's grades), "Highest Grade" or "Lowest Grade".
 
 ### Waiting lists
 
@@ -63,7 +63,7 @@ They are divided in two groups now:
 1. The first group ("Show more") places its overview options above the search/filter input field. These options **extend** the selection of rows displayed in the slot list.
 2. The second group ("Search / Filter") places its slots overview options on the right of the search input field. They **narrow down** the amount of displayed rows in the slots overview list (= filter the list).
 
-![Slot overview functions](http://www.tom4you.com/images/organizer_slotoverviewoptions.png)
+![Slot overview functions](http://www.tom4you.com/images/organizer_slotoverviewoptions2.png)
 
 ## Adding slots
 
