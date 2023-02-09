@@ -9,9 +9,15 @@ The next version of the organizer for Moodle Version 3.11 (**Organizer 3.11.5**)
 
 A **completely new developed version** of the organizer is in construction and presumably will be released in summer or autumn 2023. It won't be compatible with the current versions of the organizer.
 
-# Documentations in detail
+# Organizer version 3.11.5 (including multiple bookings)
 
-## Multiple bookings per participant (v3.11.5)
+Documentation of the changes that come along with organizer version 3.11.5. 
+
+## Multiple bookings per participant
+
+Now it is possible for participants and groups to book more than one slot per organizer instance.
+
+### Instance setting
 
 In the organizer settings you will find two new input fields:
 * Minimum of slots (a participant has to book)
@@ -19,11 +25,13 @@ In the organizer settings you will find two new input fields:
 
 _Notice: The default values (1 and 1 respective) make this organizer instance work like the organizer used to do before the introduction of the multiple bookings feature in version 3.11.5._
 
-## Adding slots (v3.11.5 and v4.1.1)
+These values can not be changed anymore after the instance was created.
 
-New: If you choose the day and time of the "from-date" the program sets the date and time of the "to-date" always so, that one slot is created. You can enlarge this period than manually as you wish.
+### Student's view
 
-## Registration view (v3.11.5)
+Participant's now see a graphic in the "My slots" section which shows their multiple booking status. How many of the required bookings has been made? Has the maximum of allowed bookings been reached?
+
+### Registration view
 
 Above the list of participants and their bookings you find following information:
 * How many participants are there in this instance
@@ -37,24 +45,28 @@ In the list you find an entry of every booking now. If a participant has no slot
 
 The new column "Sum of bookings" shows the amount of bookings a participant has done preceded by a "#". For example: "#3" means, this participant has 3 slots booked in this organizer instance. _Notice: If you insert "#3" in the search field you can filter all participants who have booked 3 slots._
 
-## Waiting lists (v3.11.5)
+### Grading
+
+If you activate grading for an organizer instance you have to choose the way moodle sums up all the grades of a single user. Under "Grade" - "Aggreggation method" in the organizer settings you can choose between "Mean of grades" (=default), "Natural" (simple addition of user's grades), "Highest Grade" or "Lowest Grade".
+
+### Waiting lists
 
 Now as participant you can make as many waiting list entries as you like. If a place in of these slots is released, your waiting list entry will promoted to a booking and the program checks, if you have reached the maximum amount of bookings a participant is entitled to make. If so, all your waiting list entries will be dismissed.
 
-## Slot overview options (v3.11.5)
+## Slot overview options
 
 They are divided in two groups now:
 1. The first group ("Show more") places its overview options above the search/filter input field. These options **extend** the selection of rows displayed in the slot list.
 2. The second group ("Search / Filter") places its slots overview options on the right of the search input field. They **narrow down** the amount of displayed rows in the slots overview list (= filter the list).
 
-## Grading with multiple bookings per participant (v3.11.5)
+## Adding slots
 
-If you activate grading for an organizer instance you have to choose the way moodle sums up all the grades of a single user. Under "Grade" - "Aggreggation method" in the organizer settings you can choose between "Mean of grades" (=default), "Natural" (simple addition of user's grades), "Highest Grade" or "Lowest Grade".
+New: If you choose the day and time of the "from-date" the program sets the date and time of the "to-date" always so, that one slot is created. You can enlarge this period than manually as you wish.
 
-## Deleting an appointment (v3.11.5)
+## Deleting an appointment
 
 If an appointment was assigned by a teacher it can be deleted by a teacher as well, involved students get notified. Use action link "Delete appointment" in the registration view.
 
-## Old and new in-app notifications in Moodle style (v3.11.5)
+## Old and new in-app notifications in Moodle style
 
 Nearly any action an organizer user can take from now on results in a good visible feedback notification designed in typical Moodle notification styles and placed at the usual page region.
