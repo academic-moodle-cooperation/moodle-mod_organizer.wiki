@@ -29,7 +29,7 @@ _Notice: The default values (1 and 1 respective) make this organizer instance wo
 
 These settings can only be changed if no bookings exist.
 
-### Student's view
+### Student view
 
 Participant's now see a graphic in the "My slots" section which shows their multiple booking status. How many of the required bookings has been made? Has the maximum of allowed bookings been reached?
 
