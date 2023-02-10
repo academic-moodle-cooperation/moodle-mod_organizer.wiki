@@ -27,6 +27,8 @@ In the organizer settings you will find two new input fields:
 
 _Notice: The default values (1 and 1 respective) make this organizer instance work like the organizer used to do before the introduction of the multiple bookings feature in version 3.11.5._
 
+These settings can only be changed if no bookings exist.
+
 ### Student's view
 
 Participant's now see a graphic in the "My slots" section which shows their multiple booking status. How many of the required bookings has been made? Has the maximum of allowed bookings been reached?
