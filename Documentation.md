@@ -43,7 +43,7 @@ Above the list of participants and their bookings you find following information
 * What is the maximum amount of slots a participant is allowed to book
 * How many participants have reached the minumum, how many participants have reached the maximum of bookings
 
-![Summary registration status of this instance](http://www.tom4you.com/images/organizer_registrationview_summary2.png)
+![Summary registration status of this instance](http://www.tom4you.com/images/organizer_registrationview_summarynew.png)
 
 If you press the button for the sending of the reminder emails now, an email will be sent to every participant who has not reached the minimum of booked slots yet.
 
@@ -63,11 +63,44 @@ Now as participant you can make as many waiting list entries as you like. If a p
 
 ## Slot overview options
 
-They are divided in two groups now:
-1. The first group ("Show more") places its overview options above the search/filter input field. These options **extend** the selection of rows displayed in the slot list.
-2. The second group ("Search / Filter") places its slots overview options on the right of the search input field. They **narrow down** the amount of displayed rows in the slots overview list (= filter the list).
+![Slot overview functions](http://www.tom4you.com/images/slotoverviewoptionsnew.jpg)
 
-![Slot overview functions](http://www.tom4you.com/images/organizer_slotoverviewoptions2.png)
+### 1. Display of slot usage statistics 
+
+* Amount of outstanding bookings so that all participants have reached the minimum amount of bookings.
+* Amount of places over all slots that are not booked yet.
+* Amount of all slots with a start date in the future.
+
+### 2. Slot overview options that enlarge the selection of slots (if they are activated)
+
+* (Display also) Hidden slots
+* Also past time slots - **Be aware: Past time slots are not shown by default!**
+
+### 3. Slot overview filter options
+
+* Text search field
+* My slots only - A slot is only shown if the actual user is a **teacher** of it.
+* Free slots only - It is not possible anymore that "Free slots only" and "Booked slots only" are both activated.
+* Booked slots only
+
+### 4. Slots shown and Show all participants
+
+* Now the amount of current displayed slots is shown.
+* Show all participants - If you activate this, all participants in all slots will be revealed (and vice versa).
+
+### New: Option to show/hide participants
+
+As teacher you can now hide the participants in the slots overview list to get a better overview of the slots. Especially useful if you have many participants per slot.
+You can show/hide the list of participants in every slot or in all slots at once.
+
+Participants are hidden:
+
+![Show/Hide participants](http://www.tom4you.com/images/showallparticipantsoff2.jpg)
+
+Participants are shown:
+
+![Show/Hide participants](http://www.tom4you.com/images/showallparticipantson2.jpg)
+
 
 ## Adding slots
 
