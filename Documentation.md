@@ -35,6 +35,10 @@ Participant's now see a graphic in the "My slots" section which shows their mult
 
 ![Student view with multiple bookings status](http://www.tom4you.com/images/organizer_studentview2.png)
 
+#### Re-Registrations
+
+Re-Registrations are still possible. The last booking made is replaced by the new one.
+
 ### Registration view
 
 Above the list of participants and their bookings you find following information:
