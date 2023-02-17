@@ -43,13 +43,13 @@ Above the list of participants and their bookings you find following information
 * What is the maximum amount of slots a participant is allowed to book
 * How many participants have reached the minumum, how many participants have reached the maximum of bookings
 
-![Summary registration status of this instance](http://www.tom4you.com/images/organizer_registrationview_summarynew.png)
+![Summary registration status of this instance](http://www.tom4you.com/images/organizer_registrationview_summarynew.jpg)
 
 If you press the button for the sending of the reminder emails now, an email will be sent to every participant who has not reached the minimum of booked slots yet.
 
 In the list you find an entry of every booking now. If a participant has no slots booked yet the list show only one row for this participant (without booking data). So you are still able to find and grade a single user or to send him/her a reminder email or to assign him/her a slot.
 
-The new column "Sum of bookings" shows the amount of bookings a participant has done preceded by a "#". For example: "#3" means, this participant has 3 slots booked in this organizer instance. _Notice: If you insert "#3" in the search field you can filter all participants who have booked 3 slots._
+The new column "Total of bookings" shows the amount of bookings a participant has done preceded by a "#". For example: "#3" means, this participant has 3 slots booked in this organizer instance. _Notice: If you insert "#3" in the search field you can filter all participants who have booked 3 slots._
 
 ![Column Total Bookings in registration view](http://www.tom4you.com/images/organizer_totalbookings2.jpg)
 
