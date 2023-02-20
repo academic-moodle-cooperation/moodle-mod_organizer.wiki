@@ -49,7 +49,7 @@ Above the list of participants and their bookings you find following information
 
 ![Summary registration status of this instance](http://www.tom4you.com/images/organizer_registrationview_summarynew.jpg)
 
-If you press the button for the sending of the reminder emails now, an email will be sent to every participant who has not reached the minimum of booked slots yet.
+If you press the button for sending the reminder emails now, an email will be sent to every participant who has not reached the minimum of booked slots yet.
 
 In the list you find an entry of every booking now. If a participant has no slots booked yet the list show only one row for this participant (without booking data). So you are still able to find and grade a single user or to send him/her a reminder email or to assign him/her a slot.
 
@@ -59,11 +59,11 @@ The new column "Total of bookings" shows the amount of bookings a participant ha
 
 ### Grading
 
-If you activate grading for an organizer instance you have to choose the way moodle sums up all the grades of a single user. Under "Grade" - "Aggregation method" in the organizer settings you can choose between "Mean of grades" (=default), "Natural" (simple addition of user's grades), "Highest Grade" or "Lowest Grade".
+If you activate grading for an organizer instance you have to choose the way moodle sums up all the grades of a single user. Under "Grade" - "Aggregation method" in the organizer settings you can choose between "Mean of grades" (= default), "Natural" (simple addition of user's grades), "Highest Grade" or "Lowest Grade".
 
 ### Waiting lists
 
-Now as participant you can make as many waiting list entries as you like. If a place in of these slots is released, your waiting list entry will promoted to a booking and the program checks, if you have reached the maximum amount of bookings a participant is entitled to make. If so, all your waiting list entries will be dismissed.
+Now as participant you can book as many waiting lists as you like. If a place in of these slots is released, your waiting list entry will be promoted to a booking and the program checks, if you have reached the maximum amount of bookings a participant is entitled to have. If so, all your waiting list entries will be dismissed.
 
 ## Slot overview options
 
@@ -71,7 +71,7 @@ Now as participant you can make as many waiting list entries as you like. If a p
 
 ### 1. Display of slot usage statistics 
 
-* Amount of outstanding bookings so that all participants have reached the minimum amount of bookings.
+* Amount of outstanding bookings so that every participant reaches the minimum amount of bookings.
 * Amount of places over all slots that are not booked yet.
 * Amount of all slots with a start date in the future.
 
@@ -84,18 +84,18 @@ Now as participant you can make as many waiting list entries as you like. If a p
 
 * Text search field
 * My slots only - A slot is only shown if the actual user is a **teacher** of it.
-* Free slots only - It is not possible anymore that "Free slots only" and "Booked slots only" are both activated.
+* Free slots only - Notice: It is not possible anymore that "Free slots only" and "Booked slots only" are both activated.
 * Booked slots only
 
-### 4. Slots shown and Show all participants
+### 4. "Slots shown" and "Show all participants"
 
-* Now the amount of current displayed slots is shown.
-* Show all participants - If you activate this, all participants in all slots will be revealed (and vice versa).
+* NNew: The amount of currently displayed slots is shown.
+* Show all participants - If you activate this option, all participants in all slots will be revealed. If you deactivate this option all participants in all slots will be hidden.
 
 ### New: Option to show/hide participants
 
 As teacher you can now hide the participants in the slots overview list to get a better overview of the slots. Especially useful if you have many participants per slot.
-You can show/hide the list of participants in every slot or in all slots at once.
+You can show/hide the list of participants in every slot or in all slots at once (see above).
 
 Participants are hidden:
 
@@ -112,7 +112,7 @@ New: If you choose the day and time of the "from-date" the program sets the date
 
 ## Deleting an appointment
 
-If an appointment was assigned by a teacher it can be deleted by a teacher as well, involved students get notified. Use action link "Delete appointment" in the registration view.
+If an appointment was assigned by a teacher it can be deleted by a teacher as well. Involved students get notified. Use action link "Delete appointment" in the registration view.
 
 ![Delete appointments in registration view](http://www.tom4you.com/images/organizer_deleteappointment2.jpg)
 
