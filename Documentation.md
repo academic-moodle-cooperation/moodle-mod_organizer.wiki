@@ -9,7 +9,7 @@ The next version of the organizer for Moodle Version 3.11 (**Organizer 3.11.5**)
 
 A **completely new developed version** of the organizer is in construction and presumably will be released in summer or autumn 2023. It won't be compatible with the current versions of the organizer.
 
-# Organizer version 3.11.5 (including multiple bookings)
+# Organizer version 3.11.5/6/7 (including multiple bookings)
 
 Documentation of the changes that come along with organizer version 3.11.5. 
 
@@ -27,7 +27,7 @@ In the organizer settings you will find two new input fields:
 
 _Notice: The default values (1 and 1 respective) make this organizer instance work like the organizer used to do before the introduction of the multiple bookings feature in version 3.11.5._
 
-These settings can only be changed if no bookings exist.
+These settings can only be changed if no bookings exist. **==> Update for Version 3.11.7: Now you can change these values anytime you like.**
 
 ### Student view
 
