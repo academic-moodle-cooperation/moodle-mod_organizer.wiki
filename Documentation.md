@@ -1,5 +1,9 @@
+# News flash (28.07.2023) !!!
+**A new organizer version 4.2 for Moodle 4.2 INCLUDING the multi-booking feature has been published yesterday: https://moodle.org/plugins/mod_organizer.**
+**It is tested and runs also with Moodle version 3.11, but you have to manipulate the "requires"-parameter in version.php to get it upgraded.**
+
 # What for?
-The goal of this documentation is to describe current changes and new functions of the Moodle activity Organizer in detail.
+The goal of this documentation is  to describe current changes and new functions of the Moodle activity Organizer in detail.
 
 # Status quo and Roadmap
 
