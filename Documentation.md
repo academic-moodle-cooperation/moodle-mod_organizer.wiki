@@ -7,4 +7,7 @@ The goal of this documentation is  to describe the features and functionalities 
 
 # What is it? Why using the Organizer?
 
-The Organizer enables students to register for appointments, which can be created by teachers. There are some tools with this functionality at the Moodle plugin market, you find a comparison table of their features [here](https://academic-moodle-cooperation.org/dokumentation/bookingapps/). 
+The Organizer enables students to register for appointments, which can be created by teachers. There are some tools with this functionality at the Moodle plugin market, you find a comparison table of their features [here](https://academic-moodle-cooperation.org/dokumentation/bookingapps/). The main advantage of the organizer is the comfortable way of creating time slots for various timeframes and the extensive notification features around the booking process.
+
+# The Settings Page
+Add and Edit an Organizer instance
