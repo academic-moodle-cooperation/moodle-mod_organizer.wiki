@@ -13,7 +13,10 @@ The Organizer enables students to register for appointments, which can be create
 
 Notice: The numbers like #U7253 or #F6043 are AMC internals (they relate to issues of the new "Organizr") and are meaningless for the community.
 
-[[The-Settings-Page]]
+[[Plugin Settings]]
+Organizer settings for the whole Moodle site
+
+[[Instance Settings]]
 Add and edit an Organizer instance
 
 [[Adding-Slots]]
