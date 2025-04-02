@@ -13,5 +13,5 @@
 * Activate waiting queues. No further limitations or specifications to them. You can apply for a slot if it is full, the programm puts you in the slot if a place gets free (and you get noticed about that), that's all.
 * Hide calendar (default: yes): dont show the Moodle calendar block (with the user's dates) in this organizer instance.
 * "No calendar events for empty slots": If checked, the slot events are written not before a slot is booked the first time
-* No reregistration after deadline: so really no booking changes are possible anymore after reaching the deadline for a slot, otherwise reregistrations are possible (but not registrations or unregistrations)
+* No reregistration after deadline: so really no booking changes are possible anymore for participants after reaching the deadline for a slot, otherwise reregistrations are possible (but not registrations or unregistrations)
 * Single print slots user fields: Define up to 10 fields with slot or user data to print out when printing a single slot. Which fields are selectable is predefined in the organizer admin settings.
