@@ -9,7 +9,7 @@ The goal of this documentation is  to describe the features and functionalities 
 
 The Organizer enables students to register for appointments, which can be created by teachers. There are some tools with this functionality at the Moodle plugin market, you find a comparison table of their features [here](https://academic-moodle-cooperation.org/dokumentation/bookingapps/). The main advantage of the organizer is the comfortable way of creating time slots for various timeframes and the extensive notification features around the booking process.
 
-# The documentation of the "old organizer"
+# The documentation of the "Old Organizer"
 
 Notice: The numbers like #U7253 or #F6043 are AMC internals (they relate to issues of the new "Organizr") and are meaningless for the community.
 
