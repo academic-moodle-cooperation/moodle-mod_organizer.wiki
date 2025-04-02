@@ -23,7 +23,7 @@ Creating slots for participants to book
 Presents an participant a list of slots he/she can book or has already booked.
 
 [[ Appointment view ]] [(#U8168)](https://redmine.academic-moodle-cooperation.org/issues/8168)
-A view for trainers only, lists all the slots of an organizer instance and includes the possibility to edit, add or delete slots one by one or in bulk.
+A view for trainers only, lists all the slots of an organizer instance and its bookings and includes the possibility to edit, add or delete slots one by one or in bulk.
 
 [[ Registration view ]] [(#F8170)](https://redmine.academic-moodle-cooperation.org/issues/8170)
 A view for trainers only which lists all the participants resp. groups who can book slots in this organizer instance.
