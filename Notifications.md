@@ -1,4 +1,4 @@
-## Instance settings
+## Instance settings: Registration notifications
 
 * Re-registrations and unregistrations only
 
