@@ -1,5 +1,0 @@
-## Instance
-
-## Appointments
-
-## Slots
