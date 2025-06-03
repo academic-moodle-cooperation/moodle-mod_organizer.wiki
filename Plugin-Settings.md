@@ -2,7 +2,7 @@
 
 Default **presettings** when adding a new organizer **instance** (can be changed there of course):
 * Maximum grade
-* Send email notifications (in which cases)
+* Send email notifications (in which cases, see "Notifications")
 * Send appointment digest to trainers or not
 * The offset of the proposed start and end date for the registration period
 
