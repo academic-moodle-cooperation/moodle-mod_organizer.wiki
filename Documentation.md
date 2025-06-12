@@ -25,7 +25,7 @@ Creating slots for participants to book
 [[Notifications]]
 What notifications are sent and what are the configuration options
 
-[[Calender-Events]]
+[[Calendar-Events]]
 Which calendar events are when written by Organizer
 
 Student view [(#U7253)](https://redmine.academic-moodle-cooperation.org/issues/7253)
