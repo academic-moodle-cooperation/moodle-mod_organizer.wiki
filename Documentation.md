@@ -22,6 +22,12 @@ Add and edit an Organizer instance
 [[Adding-Slots]]
 Creating slots for participants to book
 
+[[Notifications]]
+What notifications are sent and what are the configuration options
+
+[[Calender-Events]]
+Which calendar events are when written by Organizer
+
 Student view [(#U7253)](https://redmine.academic-moodle-cooperation.org/issues/7253)
 Presents a list of slots to participants which can be booked or has already been booked.
 
