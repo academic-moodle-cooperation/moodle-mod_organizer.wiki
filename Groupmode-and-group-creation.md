@@ -1,12 +1,12 @@
 In the instance settings you can activate groupmode by selecting the first option of "group appointments":
 
-## Use existing course groups
+## Groupmode: Use existing course groups
 
 Here the moodle course groups of this course are meant. One group member registers for the whole group but all group members receive notifications of course.
 
 You can also determine whether group trainers should be displayed in the bookings or not.
 
-### The next two options refer to the creation of groups for slots:
+==> The next two options refer to the creation of groups for slots:
 
 ## Group creation per empty slots
 
