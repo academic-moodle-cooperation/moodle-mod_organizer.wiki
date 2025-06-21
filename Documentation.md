@@ -1,4 +1,4 @@
-**This Wiki contains a comprehensive documentation of all the features and functionalities of the "old" organizer (up to version 4.5, 2025) from the developers view, written by [Thomas Niedermaier](https://github.com/bluetom), maintainer of the old organizer for some years now.**
+**This Wiki contains a comprehensive documentation of all the features and functionalities of the "old" organizer (up to version 5.0, 2025) from the developers view, written by [Thomas Niedermaier](https://github.com/bluetom), maintainer of the old organizer for some years now.**
 
 **If you have something to add please open an issue [here](https://github.com/academic-moodle-cooperation/moodle-mod_organizer/issues), thank you very much!**
 
